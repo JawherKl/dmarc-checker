@@ -56,12 +56,14 @@
       <div class="section">
         <h2>MX</h2>
         <div class="info">
-          <li *ngFor="let host of dmarcData.mx.hosts">
-            <p><span>Host:</span> {{ host.hostname }}</p>
-            <p><span>IP:</span> {{ host.addresses[0] }}</p>
-            <p><span>STARTTLS:</span> {{ host.starttls }}</p>
-            <p><span>TLS:</span> {{ host.tls }}</p>
-          </li>
+          <ul class="tag-list">
+            <li *ngFor="let host of dmarcData.mx.hosts">
+              <p><span>Host:</span> {{ host.hostname }}</p>
+              <p><span>IP:</span> {{ host.addresses[0] }}</p>
+              <p><span>STARTTLS:</span> {{ host.starttls }}</p>
+              <p><span>TLS:</span> {{ host.tls }}</p>
+            </li>
+          </ul>
         </div>
       </div>
 
