@@ -24,7 +24,7 @@ export class DmarcService {
   private readonly apiUrlMxToolbox = 'https://api.mxtoolbox.com/api/v1/Lookup';
   private readonly apiKeyMxToolbox = environment.apiKey;
 
-  constructor(private http: HttpClient) { }
+  constructor(private readonly http: HttpClient) { }
 
   checkDmarc(domain: string): Observable<DmarcResponse> {
     const body = {
