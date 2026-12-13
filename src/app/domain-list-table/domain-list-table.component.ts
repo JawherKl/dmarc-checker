@@ -9,7 +9,7 @@ import { DmarcService } from '../services/dmarc.service';
 })
 export class DomainListTableComponent implements OnInit {
 
-  constructor(private router: Router, private dmarcService: DmarcService) { }
+  constructor(private readonly router: Router, private readonly dmarcService: DmarcService) { }
 
   ngOnInit(): void {}
 
