@@ -20,7 +20,7 @@ export class DomainListDetailsComponent implements OnInit {
   errorMxtoolbox: string | null = null;
   selectedTab: string = 'dmarc'; // Default selected tab
 
-  constructor(private dmarcService: DmarcService, 
+  constructor(private readonly dmarcService: DmarcService, 
     private route: ActivatedRoute, 
     private router: Router) { }
 
