@@ -22,7 +22,7 @@ export class DomainListDetailsComponent implements OnInit {
 
   constructor(private readonly dmarcService: DmarcService, 
     private route: ActivatedRoute, 
-    private router: Router) { }
+    private readonly router: Router) { }
 
   ngOnInit(): void {
     this.route.params.subscribe(params => {
