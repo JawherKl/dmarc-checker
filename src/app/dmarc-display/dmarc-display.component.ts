@@ -21,8 +21,8 @@ export class DmarcDisplayComponent {
   selectedTab: string = 'dmarc'; // Default selected tab
   type: string = '';
 
-  constructor(private dmarcService: DmarcService, 
-    private router: Router) {}
+  constructor(private readonly dmarcService: DmarcService, 
+    private readonly router: Router) {}
 
   ngOnInit() {}
 
