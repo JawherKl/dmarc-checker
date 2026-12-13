@@ -1,4 +1,4 @@
-import { Component, OnInit } from '@angular/core';
+import { Component } from '@angular/core';
 import { DmarcService } from '../services/dmarc.service';
 import { DMARCData } from '../interfaces/dmarc';
 import { DMARCApiResponse } from '../interfaces/dmarc-mxtool';
@@ -9,7 +9,7 @@ import { Router } from '@angular/router';
   templateUrl: './dmarc-display.component.html',
   styleUrls: ['./dmarc-display.component.css']
 })
-export class DmarcDisplayComponent implements OnInit {
+export class DmarcDisplayComponent {
   dmarcData!: DMARCData;
   dmarcDataMxToolbox!: DMARCApiResponse;
   domain!: string; // Example domain
@@ -23,8 +23,6 @@ export class DmarcDisplayComponent implements OnInit {
 
   constructor(private readonly dmarcService: DmarcService, 
     private readonly router: Router) {}
-
-  ngOnInit() {}
 
   selectTab(tab: string): void {
     this.selectedTab = tab; // Change selected tab
