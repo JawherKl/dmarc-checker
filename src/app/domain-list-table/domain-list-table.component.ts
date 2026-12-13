@@ -1,4 +1,4 @@
-import { Component, OnInit } from '@angular/core';
+import { Component } from '@angular/core';
 import { Router } from '@angular/router';
 import { DmarcService } from '../services/dmarc.service';
 
@@ -7,11 +7,9 @@ import { DmarcService } from '../services/dmarc.service';
   templateUrl: './domain-list-table.component.html',
   styleUrls: ['./domain-list-table.component.css']
 })
-export class DomainListTableComponent implements OnInit {
+export class DomainListTableComponent {
 
   constructor(private readonly router: Router, private readonly dmarcService: DmarcService) { }
-
-  ngOnInit(): void {}
 
   redirectToSearchDomain(): void {
     this.router.navigate(['/']); // Correct path
