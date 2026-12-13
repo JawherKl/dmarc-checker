@@ -20,9 +20,9 @@ interface DmarcResponse {
   providedIn: 'root'
 })
 export class DmarcService {
-  private apiUrl = 'http://localhost:9060/checkdmarc'; // Update with actual API URL
-  private apiUrlMxToolbox = 'https://api.mxtoolbox.com/api/v1/Lookup';
-  private apiKeyMxToolbox = environment.apiKey;
+  private readonly apiUrl = 'http://localhost:9060/checkdmarc'; // Update with actual API URL
+  private readonly apiUrlMxToolbox = 'https://api.mxtoolbox.com/api/v1/Lookup';
+  private readonly apiKeyMxToolbox = environment.apiKey;
 
   constructor(private http: HttpClient) { }
 
